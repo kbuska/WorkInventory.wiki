@@ -1,4 +1,4 @@
-`[stepper_x]
+[stepper_x]
 step_pin: ar54
 dir_pin: ar55
 enable_pin: !ar38
@@ -314,4 +314,3 @@ aliases:
 #*# max_x = 270.0
 #*# min_y = 30.01
 #*# max_y = 270.0
-`
